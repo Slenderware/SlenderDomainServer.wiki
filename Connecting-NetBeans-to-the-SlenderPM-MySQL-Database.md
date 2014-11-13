@@ -1,4 +1,4 @@
-1.	Start WAPM Server if you have not already
+1.	Start WAMP Server if you have not already
 2.	Click on the Services tab	 in NetBeans
 3.	Right Click on Databases and select New Connection
 4.	Select MySQL (Connector/J Driver) and click Next 
