@@ -1,6 +1,7 @@
 ### findById
 Return type: 	Entity Object
 Parameters: 	int 
+
 Description:	This function returns the entity from the database with the matching ID you passed as a parameter.  
 findAll
 Return type: 	List<Entity Objects>
