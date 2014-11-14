@@ -1,4 +1,4 @@
-findById
+### findById
 Return type: 	Entity Object
 Parameters: 	int 
 Description:	This function returns the entity from the database with the matching ID you passed as a parameter.  
@@ -12,32 +12,32 @@ Return type: 	Entity Object
 Parameters: 	Entity Object
 Description:	This function persists the entity passed as a parameter into the database and returns the entity that was just persisted with its auto generated ID.
 
-merge
+### merge
 Return type: 	void
 Parameters: 	Entity Object
 Description:   	This function passes an entity as a parameter and updates that entity in the database. 
 
-remove
+### remove
 Return type: 	void
 Parameters: 	Entity Object
 Description:	This function removes the entity passed as a parameter from the database.
 
-removeById
+### removeById
 Return type: 	void
 Parameters: 	int 
 Description:	This function removes the row from the database table that matches the ID passed as a parameter.
 
-count
+### count
 Return type: 	int
 Parameters: 	none
 Description:	This function returns the number of rows/entities there are in the database table.
 
-getByPropertyName
+### getByPropertyName
 Return type: 	Entity Object
 Parameters: 	String name, String/int value
 Description:	This overridden function allows you to search for an entity by a property/column name in the database table. It returns the entity retrieved from the database table that matches its property/column name with the value passed as an input parameter. 
 
-getEntitiesByProperName
+### getEntitiesByProperName
 Return type: 	List<Entity Objects>
 Parameters: 	String name, String/int value
 Description:	This overridden function allows you to search for entities by a property/column name in the database table. It returns a list of entity retrieved from the database table that matches its property/column name with the value passed as an input parameter. 
