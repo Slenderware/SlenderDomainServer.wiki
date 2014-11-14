@@ -1,16 +1,22 @@
 ### findById
 Return type: 	Entity Object
+
 Parameters: 	int 
 
 Description:	This function returns the entity from the database with the matching ID you passed as a parameter.  
-findAll
+
+### findAll
 Return type: 	List<Entity Objects>
+
 Parameters: 	none
+
 Description:	This function returns a list of all the entities in the database table.
 
 ### persist
 Return type: 	Entity Object
+
 Parameters: 	Entity Object
+
 Description:	This function persists the entity passed as a parameter into the database and returns the entity that was just persisted with its auto generated ID.
 
 ### merge
